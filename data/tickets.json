@@ -1,0 +1,1629 @@
+{
+  "tickets": [
+    {
+      "id": "ofuku_hagaki_40_60",
+      "name": "往復ハガキ40円/60円",
+      "aliases": ["往復ハガキ40円", "往復ハガキ60円", "往復はがき40円", "往復はがき60円"],
+      "category": "切手ハガキ",
+      "type": "fixed",
+      "buyPrice": 10,
+      "note": "普通はがきは書き損じOK（切手部分・発送済みNG）。年賀はがき・かもめーるの宛名の書き損じは買取NG。よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "ofuku_hagaki_80_82",
+      "name": "往復ハガキ80円/82円",
+      "aliases": ["往復ハガキ80円", "往復ハガキ82円", "往復はがき80円", "往復はがき82円"],
+      "category": "切手ハガキ",
+      "type": "fixed",
+      "buyPrice": 30,
+      "note": "普通はがきは書き損じOK（切手部分・発送済みNG）。年賀はがき・かもめーるの宛名の書き損じは買取NG。よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "ofuku_hagaki_104",
+      "name": "往復ハガキ104円",
+      "aliases": ["往復はがき104円"],
+      "category": "切手ハガキ",
+      "type": "fixed",
+      "buyPrice": 40,
+      "note": "普通はがきは書き損じOK（切手部分・発送済みNG）。年賀はがき・かもめーるの宛名の書き損じは買取NG。よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "ofuku_hagaki_100",
+      "name": "往復ハガキ100円",
+      "aliases": ["往復はがき100円"],
+      "category": "切手ハガキ",
+      "type": "fixed",
+      "buyPrice": 35,
+      "note": "普通はがきは書き損じOK（切手部分・発送済みNG）。年賀はがき・かもめーるの宛名の書き損じは買取NG。よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "ofuku_hagaki_124_126",
+      "name": "往復ハガキ124円/126円",
+      "aliases": ["往復ハガキ124円", "往復ハガキ126円", "往復はがき124円", "往復はがき126円"],
+      "category": "切手ハガキ",
+      "type": "fixed",
+      "buyPrice": 60,
+      "note": "普通はがきは書き損じOK（切手部分・発送済みNG）。年賀はがき・かもめーるの宛名の書き損じは買取NG。よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "ofuku_hagaki_170",
+      "name": "往復ハガキ170円",
+      "aliases": ["往復はがき170円"],
+      "category": "切手ハガキ",
+      "type": "fixed",
+      "buyPrice": 80,
+      "note": "普通はがきは書き損じOK（切手部分・発送済みNG）。年賀はがき・かもめーるの宛名の書き損じは買取NG。よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "hagaki_85",
+      "name": "ハガキ85円",
+      "aliases": ["はがき85円"],
+      "category": "切手ハガキ",
+      "type": "fixed",
+      "buyPrice": 40,
+      "note": "普通はがきは書き損じOK（切手部分・発送済みNG）。年賀はがき・かもめーるの宛名の書き損じは買取NG。よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "hagaki_62_63",
+      "name": "ハガキ62円/63円",
+      "aliases": ["はがき62円", "はがき63円", "ハガキ62円", "ハガキ63円"],
+      "category": "切手ハガキ",
+      "type": "fixed",
+      "buyPrice": 30,
+      "note": "普通はがきは書き損じOK（切手部分・発送済みNG）。年賀はがき・かもめーるの宛名の書き損じは買取NG。よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "hagaki_50_52",
+      "name": "ハガキ50円/52円",
+      "aliases": ["はがき50円", "はがき52円", "ハガキ50円", "ハガキ52円"],
+      "category": "切手ハガキ",
+      "type": "fixed",
+      "buyPrice": 20,
+      "note": "普通はがきは書き損じOK（切手部分・発送済みNG）。年賀はがき・かもめーるの宛名の書き損じは買取NG。よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "hagaki_40_41",
+      "name": "ハガキ40円/41円",
+      "aliases": ["はがき40円", "はがき41円", "ハガキ40円", "ハガキ41円"],
+      "category": "切手ハガキ",
+      "type": "fixed",
+      "buyPrice": 10,
+      "note": "普通はがきは書き損じOK（切手部分・発送済みNG）。年賀はがき・かもめーるの宛名の書き損じは買取NG。よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "hagaki_30",
+      "name": "ハガキ30円",
+      "aliases": ["はがき30円"],
+      "category": "切手ハガキ",
+      "type": "fixed",
+      "buyPrice": 5,
+      "note": "普通はがきは書き損じOK（切手部分・発送済みNG）。年賀はがき・かもめーるの宛名の書き損じは買取NG。よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "stamp_sheet",
+      "name": "普通切手シート",
+      "aliases": ["切手シート"],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.50,
+      "note": "100枚/50枚シート。よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "stamp_a_kinen",
+      "name": "Aランク記念切手シート",
+      "aliases": ["A記念切手", "Aランク記念切手"],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.55,
+      "note": "よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "stamp_b_kinen",
+      "name": "Bランク記念切手シート",
+      "aliases": ["B記念切手", "Bランク記念切手"],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.50,
+      "note": "よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "stamp_c_kinen",
+      "name": "Cランク記念切手シート",
+      "aliases": ["C記念切手", "Cランク記念切手"],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.45,
+      "note": "よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "stamp_kinen",
+      "name": "記念切手シート",
+      "aliases": ["記念切手"],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.40,
+      "note": "よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "stamp_kinen_small",
+      "name": "記念切手シート（小型シート）",
+      "aliases": ["小型シート", "お年玉切手シート"],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.25,
+      "note": "お年玉切手シートと10枚未満構成のシート。よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "stamp_bara",
+      "name": "切手バラ",
+      "aliases": ["バラ切手"],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.25,
+      "note": "よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "stamp_daishi",
+      "name": "切手台紙貼り",
+      "aliases": ["台紙貼り"],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.35,
+      "note": "よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "inshi_sheet",
+      "name": "印紙シート",
+      "aliases": ["収入印紙シート"],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.60,
+      "note": "100円収入印紙は買取NG。現行柄以外は買取不可。一度貼り付けたもの・欠け・よれ・汚れNG。"
+    },
+    {
+      "id": "inshi_bara",
+      "name": "印紙バラ（最新柄のみ）",
+      "aliases": ["収入印紙バラ", "印紙バラ", "収入印紙"],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.50,
+      "note": "最新柄のみ。100円収入印紙は買取NG。現行柄以外は買取不可。一度貼り付けたもの・欠け・よれ・汚れNG。"
+    },
+    {
+      "id": "new_letterpack_light",
+      "name": "新レターパックライト",
+      "aliases": [],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.60,
+      "note": "よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "new_letterpack_plus",
+      "name": "新レターパックプラス",
+      "aliases": [],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.60,
+      "note": "よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "letterpack_light",
+      "name": "レターパックライト",
+      "aliases": [],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.60,
+      "note": "よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "letterpack_plus",
+      "name": "レターパックプラス",
+      "aliases": ["レターパック"],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.60,
+      "note": "よれ・汚れ・使用済みNG。"
+    },
+    {
+      "id": "smart_letter",
+      "name": "スマートレター",
+      "aliases": [],
+      "category": "切手ハガキ",
+      "type": "rate",
+      "rate": 0.60,
+      "note": "よれ・汚れ・使用済みNG。"
+    },
+
+    {
+      "id": "disney_1day_adult",
+      "name": "ディズニー1デーパスポート（大人）",
+      "aliases": ["ディズニーチケット大人", "ディズニーパスポート大人"],
+      "category": "ディズニー入場券",
+      "type": "ng",
+      "note": "買取NG。"
+    },
+    {
+      "id": "disney_1day_mid",
+      "name": "ディズニー1デーパスポート（中人）",
+      "aliases": ["ディズニーチケット中人", "ディズニーパスポート中人"],
+      "category": "ディズニー入場券",
+      "type": "ng",
+      "note": "買取NG。"
+    },
+    {
+      "id": "disney_1day_child",
+      "name": "ディズニー1デーパスポート（小人）",
+      "aliases": ["ディズニーチケット小人", "ディズニーパスポート小人"],
+      "category": "ディズニー入場券",
+      "type": "ng",
+      "note": "買取NG。"
+    },
+    {
+      "id": "disney_gift_card",
+      "name": "ディズニーギフトカード（1000円・500円）",
+      "aliases": ["ディズニーギフトカード"],
+      "category": "ディズニー入場券",
+      "type": "ng",
+      "note": "買取NG。"
+    },
+    {
+      "id": "disney_jtb_gift_1",
+      "name": "ディズニーリゾートJTBギフト旅行券",
+      "aliases": ["ディズニーJTB"],
+      "category": "ディズニー入場券",
+      "type": "ng",
+      "note": "買取NG。"
+    },
+
+    {
+      "id": "jtb_travel",
+      "name": "JTB旅行券/ナイストリップ",
+      "aliases": ["JTB旅行券", "ナイストリップ", "JTBナイストリップ"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.85,
+      "note": "JR回数券交換可・不可あり。カードタイプ（JTBトラベルギフト）はNG。"
+    },
+    {
+      "id": "jtb_nice_stay",
+      "name": "JTBナイスステイ",
+      "aliases": [],
+      "category": "旅行券",
+      "type": "ng",
+      "note": "買取不可。"
+    },
+    {
+      "id": "kinki_tourist",
+      "name": "近畿日本ツーリスト",
+      "aliases": ["近ツー", "近畿ツーリスト"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "nihon_ryokou",
+      "name": "日本旅行",
+      "aliases": [],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": "社員用不可。"
+    },
+    {
+      "id": "jr_east_travel",
+      "name": "JR東日本旅行券",
+      "aliases": [],
+      "category": "旅行券",
+      "type": "ng",
+      "note": "買取不可。"
+    },
+    {
+      "id": "visa_travel",
+      "name": "VISA旅行券",
+      "aliases": [],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "tobu_top_tours",
+      "name": "東武トップツアーズ",
+      "aliases": ["東武トップ"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "ana_travel",
+      "name": "ANA旅行券",
+      "aliases": ["ANA旅行", "全日空旅行券"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "view_jr_east",
+      "name": "びゅう商品券JR東日本商品券",
+      "aliases": ["びゅう商品券", "ビュー商品券", "JR東日本商品券"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "jal_travel",
+      "name": "JAL旅行券",
+      "aliases": ["JAL旅行", "日本航空旅行券"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "orange_card",
+      "name": "オレンジカード",
+      "aliases": [],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "meitetsu_kanko",
+      "name": "名鉄観光",
+      "aliases": [],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "dc_gift_travel",
+      "name": "DCギフト旅行券",
+      "aliases": ["DC旅行券"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "omc_travel",
+      "name": "OMC旅行",
+      "aliases": ["OMC旅行券"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "his_travel",
+      "name": "HIS旅行券",
+      "aliases": ["HIS"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": "ふみカードとの間違い注意！"
+    },
+    {
+      "id": "kinki_toshiba",
+      "name": "近畿日本ツーリスト（東芝グループ定年退職者招待旅行券）",
+      "aliases": ["東芝グループ旅行券", "東芝定年退職者招待旅行券"],
+      "category": "旅行券",
+      "type": "ng",
+      "note": "買取不可。"
+    },
+    {
+      "id": "visa_travel_gift",
+      "name": "VISAトラベルギフトカード",
+      "aliases": ["VISAトラベルギフト"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "nokyo_kanko",
+      "name": "農協観光",
+      "aliases": [],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": ""
+    },
+    {
+      "id": "hankyu_travel",
+      "name": "阪急交通社",
+      "aliases": ["阪急交通"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "tokyu_top_tour",
+      "name": "東急観光・トップツアー",
+      "aliases": ["東急観光", "トップツアー"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "wens_gift",
+      "name": "WENSギフトカード（JR西日本）",
+      "aliases": ["WENS", "WENSギフト", "JR西日本ギフト"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "kips",
+      "name": "KIPS",
+      "aliases": ["キップス"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "tokai_tours",
+      "name": "東海ツアーズ",
+      "aliases": [],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "nishitetsu_travel",
+      "name": "西鉄旅行",
+      "aliases": ["西鉄旅行券"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "yomiuri_travel",
+      "name": "読売旅行",
+      "aliases": ["読売旅行券"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "keio_travel",
+      "name": "京王観光旅行券",
+      "aliases": ["京王観光"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.65,
+      "note": ""
+    },
+    {
+      "id": "tokyu_hotel_gift",
+      "name": "東急ホテルギフトカード",
+      "aliases": ["東急ホテル"],
+      "category": "旅行券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "tabix_japan",
+      "name": "タビックスジャパン",
+      "aliases": [],
+      "category": "旅行券",
+      "type": "ng",
+      "note": "買取不可。"
+    },
+    {
+      "id": "hitachi_travel",
+      "name": "日立旅行券",
+      "aliases": ["日立旅行"],
+      "category": "旅行券",
+      "type": "ng",
+      "note": "買取不可。"
+    },
+
+    {
+      "id": "tosho_ken_500",
+      "name": "図書券 500円",
+      "aliases": ["図書券500円"],
+      "category": "プリペイドカード",
+      "type": "rate",
+      "rate": 0.80,
+      "note": "紙タイプの金券です。PINコード付きはNG。"
+    },
+    {
+      "id": "tosho_ken_100",
+      "name": "図書券 100円",
+      "aliases": ["図書券100円"],
+      "category": "プリペイドカード",
+      "type": "rate",
+      "rate": 0.40,
+      "note": "紙タイプの金券です。PINコード付きはNG。"
+    },
+    {
+      "id": "tosho_card",
+      "name": "図書カード",
+      "aliases": ["としょカード"],
+      "category": "プリペイドカード",
+      "type": "rate",
+      "rate": 0.75,
+      "note": "図書カードNEXTはNG。PINコード付き・穴あきの図書カードはNG。"
+    },
+    {
+      "id": "quo_card_high",
+      "name": "クオカード1000〜10000円",
+      "aliases": [],
+      "category": "プリペイドカード",
+      "type": "rate",
+      "rate": 0.80,
+      "note": "OGLまたは00〜表記の物は買取NG（店頭発行カード）。PINコード付きはNG。"
+    },
+    {
+      "id": "quo_card_low",
+      "name": "クオカード100〜777円",
+      "aliases": [],
+      "category": "プリペイドカード",
+      "type": "rate",
+      "rate": 0.35,
+      "note": "OGLまたは00〜表記の物は買取NG（店頭発行カード）。PINコード付きはNG。"
+    },
+
+    {
+      "id": "teleca",
+      "name": "テレホンカード",
+      "aliases": ["テレカ", "テレフォンカード"],
+      "category": "プリペイドカード",
+      "type": "degree",
+      "degrees": {
+        "50": 200,
+        "105": 400,
+        "300": 500,
+        "320": 500,
+        "500": 800,
+        "540": 800
+      },
+      "note": "穴あき（未使用のみ買取可）、国際、はがれ、やぶれ、折れ、破損、両面印刷は買取不可。「Uカード」「ふみカード」と間違えないよう注意。漆タイプは買取OK。"
+    },
+
+    {
+      "id": "dept_zenkoku",
+      "name": "全国百貨店共通商品券",
+      "aliases": ["全国百貨店", "百貨店共通商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.90,
+      "note": "カードタイプの商品券はNG。"
+    },
+    {
+      "id": "dept_zenkoku_chugo",
+      "name": "全国百貨店共通商品券（中合）",
+      "aliases": ["中合百貨店", "中合"],
+      "category": "百貨店商品券",
+      "type": "ng",
+      "note": "買取不可。表面中央に[中合]と記載あり。"
+    },
+    {
+      "id": "dept_keio",
+      "name": "京王百貨店",
+      "aliases": ["京王百貨店商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.75,
+      "note": ""
+    },
+    {
+      "id": "dept_odakyu",
+      "name": "小田急百貨店",
+      "aliases": ["小田急百貨店商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.75,
+      "note": ""
+    },
+    {
+      "id": "dept_sogo",
+      "name": "そごう百貨店商品券",
+      "aliases": ["そごう", "そごう百貨店"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.75,
+      "note": ""
+    },
+    {
+      "id": "dept_seibu",
+      "name": "西武百貨店商品券",
+      "aliases": ["西武百貨店"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.75,
+      "note": ""
+    },
+    {
+      "id": "dept_takashimaya",
+      "name": "高島屋百貨店商品券",
+      "aliases": ["高島屋", "高島屋百貨店"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.75,
+      "note": "全店対応のみ。"
+    },
+    {
+      "id": "dept_tokyu",
+      "name": "東急百貨店商品券",
+      "aliases": ["東急百貨店"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.75,
+      "note": ""
+    },
+    {
+      "id": "dept_tobu",
+      "name": "東武百貨店商品券",
+      "aliases": ["東武百貨店"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.75,
+      "note": "2,000円券/20,000円券は買取不可。"
+    },
+    {
+      "id": "dept_matsuya",
+      "name": "松屋百貨店商品券",
+      "aliases": ["松屋百貨店", "松屋銀座", "松屋浅草"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.75,
+      "note": "松屋銀座・松屋浅草。"
+    },
+    {
+      "id": "dept_mitsukoshi",
+      "name": "三越百貨店商品券",
+      "aliases": ["三越百貨店", "三越"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.75,
+      "note": ""
+    },
+    {
+      "id": "dept_isetan",
+      "name": "伊勢丹百貨店商品券",
+      "aliases": ["伊勢丹百貨店", "伊勢丹"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": "ホログラム無しは買取不可。"
+    },
+    {
+      "id": "dept_inoue",
+      "name": "井上百貨店",
+      "aliases": ["井上百貨店商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": ""
+    },
+    {
+      "id": "dept_okajima",
+      "name": "岡島百貨店",
+      "aliases": ["岡島百貨店商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "dept_kintetsu",
+      "name": "近鉄百貨店",
+      "aliases": ["近鉄百貨店商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "dept_keikyu",
+      "name": "京急百貨店",
+      "aliases": ["京急百貨店商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": "商品券のみ。"
+    },
+    {
+      "id": "dept_keihan",
+      "name": "京阪百貨店",
+      "aliases": ["京阪百貨店商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": "ギフト券は買取不可。"
+    },
+    {
+      "id": "dept_sanko",
+      "name": "山交百貨店",
+      "aliases": ["山交百貨店商品券"],
+      "category": "百貨店商品券",
+      "type": "ng",
+      "note": "買取不可。"
+    },
+    {
+      "id": "dept_daimaru",
+      "name": "大丸百貨店（大丸松坂屋）",
+      "aliases": ["大丸百貨店", "大丸松坂屋", "大丸"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "dept_daiwa",
+      "name": "大和百貨店",
+      "aliases": ["大和百貨店商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": "松坂屋百貨店・大丸百貨店利用可。天満屋ギフトカード（カードタイプ）は買取不可。"
+    },
+    {
+      "id": "dept_entetsu",
+      "name": "遠鉄百貨店",
+      "aliases": ["遠鉄百貨店商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "dept_hankyu",
+      "name": "阪急百貨店",
+      "aliases": ["阪急百貨店商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "dept_fukudaya",
+      "name": "福田屋",
+      "aliases": ["福田屋百貨店", "福田屋商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": "FKDギフトカード買取不可。"
+    },
+    {
+      "id": "dept_meitetsu",
+      "name": "名鉄百貨店",
+      "aliases": ["名鉄百貨店商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "dept_keisei",
+      "name": "京成百貨店",
+      "aliases": ["京成百貨店商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.40,
+      "note": ""
+    },
+    {
+      "id": "dept_tenmaya",
+      "name": "天満屋",
+      "aliases": ["天満屋百貨店", "天満屋商品券"],
+      "category": "百貨店商品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": ""
+    },
+
+    {
+      "id": "jcb_gift",
+      "name": "JCBギフトカード",
+      "aliases": ["JCBギフト"],
+      "category": "信販系ギフトカード",
+      "type": "rate",
+      "rate": 0.85,
+      "note": "左上のロゴで判断。JCBプレモカードはNG。JCBギフトカード5000円券は左上のロゴ・ロゴ文字を要確認。"
+    },
+    {
+      "id": "jtb_nice_gift",
+      "name": "JTBナイスギフト",
+      "aliases": [],
+      "category": "信販系ギフトカード",
+      "type": "rate",
+      "rate": 0.85,
+      "note": "左上のロゴ・ロゴ文字を要確認。"
+    },
+    {
+      "id": "jtb_nice_shop",
+      "name": "JTBナイスショップ",
+      "aliases": [],
+      "category": "信販系ギフトカード",
+      "type": "ng",
+      "note": "買取不可。カードタイプNG。"
+    },
+    {
+      "id": "visa_gift",
+      "name": "VISAギフトカード",
+      "aliases": ["VISAギフト"],
+      "category": "信販系ギフトカード",
+      "type": "rate",
+      "rate": 0.85,
+      "note": "左上の文字が[VISA]になっているか確認。"
+    },
+    {
+      "id": "vja_gift",
+      "name": "VJAギフトカード",
+      "aliases": ["VJAギフト", "VJA"],
+      "category": "信販系ギフトカード",
+      "type": "rate",
+      "rate": 0.85,
+      "note": "左上の文字が[VJA]になっているか確認。"
+    },
+    {
+      "id": "uc_gift",
+      "name": "UCギフトカード",
+      "aliases": ["UCギフト", "UC"],
+      "category": "信販系ギフトカード",
+      "type": "rate",
+      "rate": 0.85,
+      "note": "タロス登録時注意！[UC]。ホログラムなしNG。"
+    },
+    {
+      "id": "dc_gift",
+      "name": "DCギフト",
+      "aliases": ["DCギフトカード"],
+      "category": "信販系ギフトカード",
+      "type": "rate",
+      "rate": 0.80,
+      "note": "タロス登録時注意！[DC]。ホログラムなしNG。"
+    },
+    {
+      "id": "amex_gift",
+      "name": "アメリカンエクスプレス（アメックス）",
+      "aliases": ["アメックス", "AMEX", "アメリカンエクスプレス"],
+      "category": "信販系ギフトカード",
+      "type": "rate",
+      "rate": 0.80,
+      "note": ""
+    },
+    {
+      "id": "diners",
+      "name": "ダイナース",
+      "aliases": ["ダイナースギフト"],
+      "category": "信販系ギフトカード",
+      "type": "ng",
+      "note": "買取不可。"
+    },
+    {
+      "id": "mufj_nicos_gift",
+      "name": "三菱UFJニコスギフトカード",
+      "aliases": ["ニコスギフト", "UFJニコス", "三菱UFJニコス", "ニコスギフトカード"],
+      "category": "信販系ギフトカード",
+      "type": "rate",
+      "rate": 0.85,
+      "note": "旧デザイン（中央に大きくNICOSの文字）はNG。"
+    },
+    {
+      "id": "million_gift",
+      "name": "ミリオンギフトカード",
+      "aliases": ["ミリオンギフト", "ミリオン"],
+      "category": "信販系ギフトカード",
+      "type": "rate",
+      "rate": 0.80,
+      "note": ""
+    },
+    {
+      "id": "nissenren_gift",
+      "name": "日専連ギフトカード",
+      "aliases": ["日専連ギフト", "日専連"],
+      "category": "信販系ギフトカード",
+      "type": "rate",
+      "rate": 0.80,
+      "note": ""
+    },
+    {
+      "id": "visa_chinatown",
+      "name": "VISA 横浜中華街限定",
+      "aliases": ["VISA横浜中華街", "横浜中華街限定"],
+      "category": "信販系ギフトカード",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+
+    {
+      "id": "beer_ticket",
+      "name": "ビール共通券",
+      "aliases": ["ビール券", "ビール共通"],
+      "category": "ビール券等食品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": "有効期限3か月未満NG。有効期限なしOK。"
+    },
+    {
+      "id": "seishu_ticket",
+      "name": "清酒券",
+      "aliases": ["清酒"],
+      "category": "ビール券等食品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": "上撰清酒ご贈答券は買取不可。"
+    },
+    {
+      "id": "jeff_gourmet",
+      "name": "ジェフグルメ",
+      "aliases": ["ジェフグルメカード"],
+      "category": "ビール券等食品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": "東日本復興支援プロジェクトは買取不可。"
+    },
+    {
+      "id": "okome_ticket",
+      "name": "お米券/全国共通おこめギフト券",
+      "aliases": ["お米券", "おこめ券", "おこめギフト券", "米券"],
+      "category": "ビール券等食品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": ""
+    },
+    {
+      "id": "mac_card",
+      "name": "マックカード",
+      "aliases": ["マクドナルドカード"],
+      "category": "ビール券等食品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": ""
+    },
+    {
+      "id": "haagen_dazs",
+      "name": "ハーゲンダッツ（全額面）",
+      "aliases": ["ハーゲンダッツ", "ハーゲンダッツギフト券"],
+      "category": "ビール券等食品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": "ビール券同様の額面表記。"
+    },
+    {
+      "id": "jtb_nice_gourmet",
+      "name": "JTBナイスグルメ",
+      "aliases": [],
+      "category": "ビール券等食品券",
+      "type": "ng",
+      "note": "買取不可。"
+    },
+    {
+      "id": "sushi_ticket",
+      "name": "すし券",
+      "aliases": ["寿司券"],
+      "category": "ビール券等食品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": ""
+    },
+    {
+      "id": "dennys_ticket",
+      "name": "デニーズ食事券",
+      "aliases": ["デニーズ"],
+      "category": "ビール券等食品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "meat_ticket",
+      "name": "お肉のギフト券",
+      "aliases": ["お肉ギフト", "肉ギフト券"],
+      "category": "ビール券等食品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "kani_doraku",
+      "name": "かに道楽ギフト券",
+      "aliases": ["かに道楽"],
+      "category": "ビール券等食品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "cold_stone",
+      "name": "コールドストーンアイスクリームギフト券",
+      "aliases": ["コールドストーン"],
+      "category": "ビール券等食品券",
+      "type": "rate",
+      "rate": 0.25,
+      "note": ""
+    },
+
+    {
+      "id": "super_01_aeon",
+      "name": "イオン商品券",
+      "aliases": ["イオン商品券", "イオン", "AEON"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.85,
+      "note": "イオンギフトカード（カードタイプ）は買取NG"
+    },
+    {
+      "id": "super_02_seven_i",
+      "name": "セブン＆アイ共通商品券",
+      "aliases": ["セブン＆アイ共通商品券", "セブン&アイ共通商品券", "セブンアイ共通商品券", "セブン＆アイ", "セブンアンドアイ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.85,
+      "note": "復興支援商品券はNG"
+    },
+    {
+      "id": "super_03_rakuten_kc",
+      "name": "楽天KCギフトカード",
+      "aliases": ["楽天KCギフトカード", "楽天KC", "楽天ギフトカード"],
+      "category": "スーパー商品券",
+      "type": "ng",
+      "note": ""
+    },
+    {
+      "id": "super_04_tokyu_store",
+      "name": "東急ストア・東急グループ商品券",
+      "aliases": ["東急ストア・東急グループ商品券", "東急ストア商品券", "東急グループ商品券", "東急ストア", "東急グループ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_05_tobu_store",
+      "name": "東武ストア",
+      "aliases": ["東武ストア商品券", "東武ストア"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_06_iy_group",
+      "name": "IY（イトーヨーカドー）グループ商品券",
+      "aliases": ["IY（イトーヨーカドー）グループ商品券", "IYグループ商品券", "イトーヨーカドー商品券", "イトーヨーカドー", "ヨーカドー"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": "セブン＆アイの旧券です"
+    },
+    {
+      "id": "super_07_akachan_honpo",
+      "name": "アカチャンホンポ",
+      "aliases": ["アカチャンホンポ商品券", "アカチャンホンポ", "赤ちゃん本舗"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_08_appleland",
+      "name": "アップルランド商品券",
+      "aliases": ["アップルランド商品券", "アップルランド"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": ""
+    },
+    {
+      "id": "super_09_alpen",
+      "name": "アルペン商品券",
+      "aliases": ["アルペン商品券", "アルペン"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_10_uny",
+      "name": "ユニー",
+      "aliases": ["ユニー商品券", "ユニー"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_11_izumiya",
+      "name": "イズミヤ商品券",
+      "aliases": ["イズミヤ商品券", "イズミヤ"],
+      "category": "スーパー商品券",
+      "type": "ng",
+      "note": ""
+    },
+    {
+      "id": "super_12_inageya",
+      "name": "いなげや商品券",
+      "aliases": ["いなげや商品券", "いなげや", "イナゲヤ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_13_ecos",
+      "name": "エコス商品券",
+      "aliases": ["エコス商品券", "エコス"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_14_ok_store",
+      "name": "オーケーストア",
+      "aliases": ["オーケーストア商品券", "オーケーストア", "OKストア"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_15_oozeki",
+      "name": "オオゼキ商品券",
+      "aliases": ["オオゼキ商品券", "オオゼキ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_16_ogino",
+      "name": "オギノ",
+      "aliases": ["オギノ商品券", "オギノ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "super_17_keikyu_store",
+      "name": "京急ストア",
+      "aliases": ["京急ストア商品券", "京急ストア", "けいきゅうストア"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": "500円券はNG"
+    },
+    {
+      "id": "super_18_kohnan",
+      "name": "コーナン",
+      "aliases": ["コーナン商品券", "コーナン"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_19_kojima",
+      "name": "コジマ商品券",
+      "aliases": ["コジマ商品券", "コジマ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_20_cgc",
+      "name": "CGCグループ商品券",
+      "aliases": ["CGCグループ商品券", "CGC商品券", "CGC"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_21_seiyu",
+      "name": "西友商品券",
+      "aliases": ["西友商品券", "西友", "せいゆう"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_22_daiei",
+      "name": "ダイエーグループ",
+      "aliases": ["ダイエーグループ商品券", "ダイエー商品券", "ダイエーグループ", "ダイエー"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_23_tower_records",
+      "name": "タワーレコード商品券",
+      "aliases": ["タワーレコード商品券", "タワーレコード", "タワレコ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_24_tsuruha",
+      "name": "ツルハグループ商品券",
+      "aliases": ["ツルハグループ商品券", "ツルハ商品券", "ツルハグループ", "ツルハ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": ""
+    },
+    {
+      "id": "super_25_tokyu_hands",
+      "name": "東急ハンズ",
+      "aliases": ["東急ハンズ商品券", "東急ハンズ", "ハンズ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_26_donki",
+      "name": "ドンキホーテ",
+      "aliases": ["ドンキホーテ商品券", "ドンキホーテ", "ドンキ", "ドン・キホーテ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_27_parco",
+      "name": "パルコ",
+      "aliases": ["パルコ商品券", "パルコ", "PARCO"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_28_bic_camera",
+      "name": "ビックカメラ商品券",
+      "aliases": ["ビックカメラ商品券", "ビックカメラ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_29_prince",
+      "name": "プリンスホテルプリンスチケット",
+      "aliases": ["プリンスホテルプリンスチケット", "プリンスチケット", "プリンスホテル"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_30_beisia",
+      "name": "ベイシア商品券",
+      "aliases": ["ベイシア商品券", "ベイシア"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_31_heiwado",
+      "name": "平和堂商品券",
+      "aliases": ["平和堂商品券", "平和堂", "へいわどう"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_32_mycal",
+      "name": "マイカル",
+      "aliases": ["マイカル商品券", "マイカル"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_33_matsukiyo",
+      "name": "マツモトキヨシ株主優待券",
+      "aliases": ["マツモトキヨシ株主優待券", "マツモトキヨシ優待券", "マツモトキヨシ", "マツキヨ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_34_marui",
+      "name": "丸井商品券",
+      "aliases": ["丸井商品券", "丸井", "マルイ", "OIOI"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_35_maruetsu",
+      "name": "マルエツ商品券",
+      "aliases": ["マルエツ商品券", "マルエツ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_36_yaoko",
+      "name": "ヤオコー商品券",
+      "aliases": ["ヤオコー商品券", "ヤオコー"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_37_yodobashi",
+      "name": "ヨドバシカメラ",
+      "aliases": ["ヨドバシカメラ商品券", "ヨドバシカメラ", "ヨドバシ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_38_life",
+      "name": "ライフコーポレーション商品券",
+      "aliases": ["ライフコーポレーション商品券", "ライフ商品券", "ライフコーポレーション", "ライフ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_39_lalaport",
+      "name": "ららぽーと商品券",
+      "aliases": ["ららぽーと商品券", "ららぽーと"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.70,
+      "note": ""
+    },
+    {
+      "id": "super_40_nokyo",
+      "name": "農協",
+      "aliases": ["農協商品券", "農協", "JA商品券", "JA"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": ""
+    },
+    {
+      "id": "super_41_lumine",
+      "name": "ルミネ商品券",
+      "aliases": ["ルミネ商品券", "ルミネ", "LUMINE"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": ""
+    },
+    {
+      "id": "super_42_yellow_hat",
+      "name": "イエローハットギフト",
+      "aliases": ["イエローハットギフト券", "イエローハットギフト", "イエローハット"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": ""
+    },
+    {
+      "id": "super_43_omocha",
+      "name": "おもちゃ券",
+      "aliases": ["おもちゃ券", "オモチャ券"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": ""
+    },
+    {
+      "id": "super_44_toysrus",
+      "name": "トイザらス",
+      "aliases": ["トイザらス商品券", "トイザらス", "トイザラス", "トイザルス"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.60,
+      "note": ""
+    },
+    {
+      "id": "super_45_nishiginza",
+      "name": "西銀座デパート商品券",
+      "aliases": ["西銀座デパート商品券", "西銀座デパート", "西銀座"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "super_46_hana_midori",
+      "name": "花とみどりのギフト券",
+      "aliases": ["花とみどりのギフト券", "花とみどり", "花みどり"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": "有効期限なしの【オレンジ色金券】はNG"
+    },
+    {
+      "id": "super_47_panasonic",
+      "name": "パナソニックギフト",
+      "aliases": ["パナソニックギフト券", "パナソニックギフト", "パナソニック"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "super_48_hitachi",
+      "name": "日立家電ギフト券",
+      "aliases": ["日立家電ギフト券", "日立家電ギフト", "日立家電", "日立ギフト券"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "super_49_best_denki",
+      "name": "ベスト電器商品券",
+      "aliases": ["ベスト電器商品券", "ベスト電器"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "super_50_poplar",
+      "name": "ポプラ株主優待券",
+      "aliases": ["ポプラ株主優待券", "ポプラ優待券", "ポプラ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "super_51_aoyama",
+      "name": "洋服の青山ギフト券",
+      "aliases": ["洋服の青山ギフト券", "洋服の青山", "青山ギフト券"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": "カードタイプNG"
+    },
+    {
+      "id": "super_52_lalaport_meal",
+      "name": "ららぽーと共通お買い物・お食事券（500円券）",
+      "aliases": ["ららぽーと共通お買い物・お食事券", "ららぽーとお買い物券", "ららぽーとお食事券"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "super_53_royal_hc",
+      "name": "ロイヤルホームセンター商品券",
+      "aliases": ["ロイヤルホームセンター商品券", "ロイヤルホームセンター", "ロイヤルHC"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "super_54_aoki",
+      "name": "AOKI商品券",
+      "aliases": ["AOKI商品券", "AOKI", "アオキ商品券", "アオキ"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "super_55_idc_otsuka",
+      "name": "IDC大塚家具商品券",
+      "aliases": ["IDC大塚家具商品券", "IDC大塚家具", "大塚家具商品券", "大塚家具"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "super_56_autobacs",
+      "name": "オートバックス商品券",
+      "aliases": ["オートバックス商品券", "オートバックス"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "super_57_joyful_honda",
+      "name": "ジョイフル本田",
+      "aliases": ["ジョイフル本田商品券", "ジョイフル本田"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "super_58_sotetsu_rosen",
+      "name": "相鉄ローゼン商品券",
+      "aliases": ["相鉄ローゼン商品券", "相鉄ローゼン", "そうてつローゼン"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.50,
+      "note": ""
+    },
+    {
+      "id": "super_59_itoham",
+      "name": "伊藤ハムギフト券",
+      "aliases": ["伊藤ハムギフト券", "伊藤ハム"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.40,
+      "note": ""
+    },
+    {
+      "id": "super_60_xebio",
+      "name": "ゼビオギフト券",
+      "aliases": ["ゼビオギフト券", "ゼビオ", "XEBIO"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.40,
+      "note": ""
+    },
+    {
+      "id": "super_61_izumi_yume",
+      "name": "イズミ・ゆめタウン商品券",
+      "aliases": ["イズミ・ゆめタウン商品券", "ゆめタウン商品券", "イズミ商品券", "ゆめタウン"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.30,
+      "note": ""
+    },
+    {
+      "id": "super_62_kikkoman",
+      "name": "キッコーマンギフト券",
+      "aliases": ["キッコーマンギフト券", "キッコーマン"],
+      "category": "スーパー商品券",
+      "type": "rate",
+      "rate": 0.30,
+      "note": ""
+    },
+    {
+      "id": "super_63_mitsuya_cider",
+      "name": "三ツ矢サイダーギフト券",
+      "aliases": ["三ツ矢サイダーギフト券", "三ツ矢サイダー", "みつやサイダー", "サイダーギフト券"],
+      "category": "スーパー商品券",
+      "type": "ng",
+      "note": ""
+    },
+    {
+      "id": "super_64_kirin_lemon",
+      "name": "キリンレモンギフト券",
+      "aliases": ["キリンレモンギフト券", "キリンレモン"],
+      "category": "スーパー商品券",
+      "type": "ng",
+      "note": ""
+    }
+  ]
+}

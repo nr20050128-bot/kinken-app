@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f0f0f0;
+  --header-bg: #2c3e50;
+  --user-bubble: #3b82f6;
+  --bot-bubble: #ffffff;
+  --bot-text: #1a1a1a;
+  --input-bg: #ffffff;
+  --border: #d1d5db;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  font-size: 15px;
+  background: var(--bg);
+  color: #1a1a1a;
+  -webkit-text-size-adjust: 100%;
+}
